@@ -918,6 +918,53 @@ body:not(.hc) .coach-home,body:not(.hc) .coach-menu{--coach-navy:#07346d;--coach
 .coach-menu .pm-btn{align-items:flex-start;text-align:left;justify-content:center;min-height:132px;padding:16px 16px 16px 72px;font-size:21px;border:1px solid #c6d9eb;border-left:5px solid var(--group-color,#0062c4);box-shadow:0 3px 10px #07346d0b;gap:5px}.coach-menu .pm-btn .ico{position:absolute;left:16px;top:48px;font-size:30px}.coach-menu .pm-btn .step{left:16px;top:12px;width:26px;height:26px;font-size:14px;background:#e4f2fd;color:#07346d}.coach-menu .pm-btn small{font-size:14px;line-height:1.45}.coach-menu .pm-btn.hot{border-color:#f59a1b}.coach-menu .coach-context{border-left:6px solid #287b18;text-align:left}.coach-menu .coach-context b{color:#07346d}
 body.hc .coach-hero{background:#000;color:#fff}body.hc .coach-group h3:before{background:#000}body.hc .coach-home .home-sync{border:3px solid #000}
 @media(max-width:650px){.coach-home,.coach-menu{gap:14px}.coach-hero{padding:15px;gap:12px}.coach-hero .home-logo{width:68px}.coach-home .home-grid,.coach-menu .pmenu{grid-template-columns:1fr}.coach-home .home-btn{min-height:88px;display:grid;grid-template-columns:38px 1fr;gap:4px 12px;padding:14px;font-size:20px}.coach-home .home-btn .ico{grid-row:1/3}.coach-home .home-btn small{grid-column:2}.coach-home .home-sync .btn{flex:1 1 100%}.coach-menu .pm-btn{min-height:112px}.coach-home .class-chip{min-height:46px}}
+
+/* ===== Terrain & Coaching 7.0 — couche visuelle, sans modification des calculs ===== */
+body:not(.hc){--navy:#07346D;--blue:#0062C4;--lane:#0062C4;--bg:#F2F7FC;--ink:#102D50;--line:#C6D9EB;--lane-soft:#E4F3FF;--muted:#465B73;--good:#287B18;--warn:#985000;--accent:#F59A1B}
+body:not(.hc) #topbar{background:#07346d;border-bottom-color:#00a5ed}
+body:not(.hc) .sect-head{background:#07346d;color:white;border:0;border-bottom:4px solid #00a5ed;padding:14px 16px}
+body:not(.hc) .sect-head h2,body:not(.hc) .sect-head h3{color:white}
+body:not(.hc) .sect-head .hint,body:not(.hc) .sect-head .muted{color:#e4f3ff}
+body:not(.hc) .sect-head .class-chip:not(.on){background:white;color:#07346d}
+body:not(.hc) .sect-head .class-chip.on{background:#0062c4;color:white;border-color:#a9dfff}
+body:not(.hc) .panel>h2,body:not(.hc) .panel>.row.between:first-child>h2{border-left:4px solid #00a5ed;padding-left:10px}
+body:not(.hc) .tabs{background:#e4f3ff;padding:5px;border-radius:12px}
+body:not(.hc) .tab{border-color:transparent;background:white;color:#07346d}
+body:not(.hc) .tab.on{background:#07346d;color:white}
+body:not(.hc) .btn.primary{background:#0062c4;border-color:#0062c4;color:white}
+body:not(.hc) .btn.green{background:#287b18;border-color:#287b18;color:white}
+body:not(.hc) .btn.orange{background:#fff0d9;border-color:#f59a1b;color:#07346d}
+body:not(.hc) .tablewrap{border-width:1px;border-color:#c6d9eb}
+body:not(.hc) .tablewrap th{font-weight:800}
+body:not(.hc) .tile{border-width:1px;border-top:4px solid #00a5ed}
+body:not(.hc) .ev-total{background:#07346d}
+body:not(.hc) .prog-card.today{border-color:#287b18;border-left-width:6px}
+body:not(.hc) .qr-box img{border-color:#07346d}
+body:not(.hc) .animer-head{background:#e4f3ff;border-left:5px solid #0062c4}
+body:not(.hc) .dk-chrono{background:#07346d;border-bottom:3px solid #00a5ed}
+body:not(.hc) .dk-chrono .btn.primary{background:#287b18;color:white}
+body:not(.hc) .dk-tools{background:#f2f7fc;border-radius:10px}
+body:not(.hc) .stile:not(.ok):not(.near):not(.far):not(.live){border-top-color:#a8c8e5;border-right-color:#a8c8e5;border-bottom-color:#a8c8e5}
+body:not(.hc) .st-tools{background:rgba(7,52,109,.045)}
+body:not(.hc) .ep-lesson{border-left:6px solid #0062c4;box-shadow:0 2px 8px rgba(7,52,109,.07)}
+body:not(.hc) .ep-case{border:2px solid #c6d9eb;border-top:5px solid #0062c4}
+body:not(.hc) .ep-case:nth-child(2){border-top-color:#287b18}
+body:not(.hc) .ep-case:nth-child(3){border-top-color:#f59a1b}
+body:not(.hc) .ep-case.on{background:#07346d;color:white;border-color:#07346d}
+body:not(.hc) .ep-n{background:#e4f3ff;color:#07346d}
+body:not(.hc) .ep-step{border-left:5px solid #0062c4}
+body:not(.hc) .ep-h{padding:10px;background:#e4f3ff;border-radius:10px}
+body:not(.hc) .ep-learn{background:#edf7e8;border-left:4px solid #287b18}
+body:not(.hc) .home-btn.scan{background:#fff0d9;color:#07346d;border:2px solid #f59a1b}
+body:not(.hc) .home-btn.send{background:#287b18;color:white}
+body:not(.hc) .home-btn.saisie{background:#0062c4;color:white}
+.student-hero{width:100%;max-width:900px;box-sizing:border-box}
+.student-home .home-grid:not(.two):not(.row3):not(.row4){grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+.student-home .home-btn{padding:12px;min-height:110px;font-size:20px}
+.student-home .home-btn .ico{font-size:32px}
+@media(max-width:600px){.student-home .home-grid{grid-template-columns:1fr}.student-home .home-btn{min-height:76px;font-size:18px}.ep-case{margin:0 2px;min-width:0}.ep-case b{font-size:17px}.ep-case small{font-size:12px;overflow-wrap:anywhere}.tabs{flex-wrap:wrap!important}.tabs .tab{flex:1 1 125px;min-height:44px}}
+@media print{body:not(.hc) .sect-head{background:white;color:#07346d;border:1px solid #07346d}body:not(.hc) .sect-head h2,body:not(.hc) .sect-head h3{color:#07346d}}
+
 </style>
 </head>
 <body class="has-dock">
@@ -937,7 +984,7 @@ body.hc .coach-hero{background:#000;color:#fff}body.hc .coach-group h3:before{ba
 <div id="cdOverlay" class="cd-overlay" hidden></div>
 <div id="soBoard" class="so-board" hidden></div>
 <div id="signature" title="Emilie BIDAULT · Romain CHAUVIRE · Quentin DELISLE">E. <b>BIDAULT</b> · R. <b>CHAUVIRE</b> · Q. <b>DELISLE</b></div>
-<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 6.0.2 · ⓘ</div>
+<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 7.0.0 · ⓘ</div>
 <div id="modalRoot"></div>
 
 <script src="lib/zxing-reader.js"></script>
@@ -14830,7 +14877,7 @@ function renderHomeEleve() {
     const has = !!(S.seance && S.seance.classId === cls().id), today = has && seanceToday();
     const k = cls();
     if (!has) {
-        $("#main").innerHTML = `<div class="home">
+        $("#main").innerHTML = `<div class="home student-home"><header class="coach-hero student-hero"><div><div class="coach-kicker">N’EPS numérique · CA1</div><h2>Espace élève</h2><p>Avant · Pendant · Après la course</p></div></header>
     <img class="home-logo" src="${LOGO_SRC}" alt="N'EPS numérique – CA1 Demi-fond">
     <div class="home-lesson"><div class="big">Aucune séance</div><div style="font-weight:800">Scanne le QR de la séance affiché par ton enseignant.</div></div>
     <div class="home-grid"><button class="home-btn scan" data-action="go" data-view="receive"><span class="ico">📷</span>Scanner la séance</button></div>
@@ -14853,7 +14900,7 @@ function renderHomeEleve() {
         ${ev ? `<button class="home-btn stats ${S.evalPend ? "ev-pend" : ""}" data-action="evOpen"><span class="ico">📝</span>${EVC().mode === "co" ? "J'évalue un camarade" : EVC().mode === "both" ? "Je m'évalue · j'évalue" : "Je m'évalue"}</button>` : ""}
         <button class="home-btn send" data-action="go" data-view="send"><span class="ico">📤</span>Envoyer mes saisies</button>
         <button class="home-btn scan" data-action="go" data-view="bilans" data-sub="synthese"><span class="ico">📊</span>Résultats</button></div>`;
-    $("#main").innerHTML = `<div class="home">
+    $("#main").innerHTML = `<div class="home student-home"><header class="coach-hero student-hero"><div><div class="coach-kicker">N’EPS numérique · CA1</div><h2>Espace élève</h2><p>Avant · Pendant · Après la course</p></div></header>
     <div class="class-chips"><span class="class-chip on">🏫 ${esc(k.name)}</span>${teamChip()}</div>${lesson}
     <div class="muted center" style="font-size:14px;font-weight:700">${S.seance.from === "local" ? "Séance du" : "Séance scannée le"} ${new Date(S.seance.at).toLocaleDateString("fr-FR")} à ${new Date(S.seance.at).toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" })} · <button class="btn small ghost" data-action="go" data-view="receive">📷 Scanner une autre séance</button></div>
     ${today ? "" : `<div class="home-lesson"><div class="big">🔒 Saisie fermée</div><div style="font-weight:800">Cette séance n'est pas celle d'aujourd'hui : on ne peut plus saisir ni observer. Scanne le QR de la séance du jour.</div></div>`}
@@ -23109,7 +23156,7 @@ function askNewPin(next) {
     draw();
 }
 /* À propos : auteurs, version, référentiels */
-const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "6.0.2", date: "2 décembre 2026" };
+const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "7.0.0", date: "2 décembre 2026" };
 /* Tutoriel d'installation : proposé à la première ouverture si l'application n'est pas déjà installée */
 const isInstalled = () => { try {
     return !!(navigator.standalone || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches));

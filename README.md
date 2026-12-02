@@ -1,3 +1,5 @@
+Version 7.0.0 : thème Terrain & Coaching étendu aux écrans enseignant et élève. Les actions, calculs et données restent inchangés.
+
 # CA1 Demi-fond – N'EPS numérique
 
 Version 6.0.1 (2 décembre 2026) : en mode Animer, la barre du haut s'efface et le panneau chrono s'affine pour agrandir les tuiles ; croix de fermeture des fenêtres sans rond.
